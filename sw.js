@@ -1,5 +1,5 @@
 // Cache do app para funcionar offline. Ao publicar uma versão nova, o VERSION muda sozinho no build.
-const VERSION = 'adja-202610231329';
+const VERSION = 'adja-202611271100';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
